@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rental Pay — Full-Stack Real Estate Rental Platform</title>
+  <link rel="shortcut icon" href="/assets/images/data-image/logo-k.jpg" type="image/x-icon" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+  <!-- ====== Navigation ====== -->
+  <nav class="nav" id="navbar">
+    <div class="nav-inner">
+      <a href="/index.html" class="head-f1">
+        <img src="/assets/images/data-image/logo-k-removebg-preview.png" alt="Rental Pay Logo" />
+        <span>Rental Pay</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <div class="head-f2" id="navMenu">
+        <ul class="nav_btn">
+          <li><a href="/index.html">Home</a></li>
+          <li><a href="/pages/about.html">About</a></li>
+          <li><a href="/pages/services.html">Services</a></li>
+          <li><a href="/pages/properties.html">Rent Houses</a></li>
+          <li><a href="/pages/add-property.html">List Property</a></li>
+          <li><a class="kayas-btn" href="/pages/login.html"><i class="fa-regular fa-user"></i> Log In / Sign Up</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ====== Hero Section ====== -->
+  <header id="Home" class="hero-rp">
+    <div class="container-rp">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <span class="hero-badge"><i class="fa-solid fa-shield-halved"></i> Verified Rental Marketplace</span>
+          <h1 class="hero-title">Find Your Perfect Place to Call Home.</h1>
+          <p class="hero-desc">
+            Discover beautiful rental properties, connect with trusted property owners, and experience a simpler way to find your next home.
+          </p>
+          <div class="hero-actions">
+            <a href="#Rent_House" class="btn-rp btn-gold-rp">Explore Properties <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="/pages/add-property.html" class="btn-rp btn-outline-light">List Your Property</a>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat"><strong>MySQL</strong><span>Live Database</span></div>
+            <div class="hero-stat"><strong>Direct</strong><span>Owner Connect</span></div>
+            <div class="hero-stat"><strong>Role-Based</strong><span>Secure Access</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual-card">
+          <img src="/assets/images/data-image/myHome.png" alt="Modern Rental Residence" />
+          <div class="hero-floating-tag">
+            <div>
+              <h4>Featured Residence</h4>
+              <p><i class="fa-solid fa-location-dot"></i> Civil Line, Satna • 2BHK</p>
+            </div>
+            <div class="hero-floating-price">$59<span>/mo</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-search-wrap">
+        <form class="hero-search-form" id="heroSearchForm">
+          <div class="search-field">
+            <label for="heroLocation">Location</label>
+            <input type="text" id="heroLocation" placeholder="e.g. Civil Line, Satna" />
+          </div>
+          <div class="search-field">
+            <label for="heroType">Property Type</label>
+            <select id="heroType">
+              <option value="">All Types</option>
+              <option value="Apartment">Apartment</option>
+              <option value="Independent House">Independent House</option>
+              <option value="Villa">Villa</option>
+            </select>
+          </div>
+          <div class="search-field">
+            <label for="heroBudget">Monthly Budget</label>
+            <select id="heroBudget">
+              <option value="">Any Budget</option>
+              <option value="30">Up to $30 / mo</option>
+              <option value="50">Up to $50 / mo</option>
+              <option value="100">Up to $100 / mo</option>
+            </select>
+          </div>
+          <div class="search-field">
+            <label for="heroBhk">Bedrooms (BHK)</label>
+            <select id="heroBhk">
+              <option value="">Any BHK</option>
+              <option value="1BHK">1 BHK</option>
+              <option value="2BHK">2 BHK</option>
+              <option value="3BHK">3 BHK</option>
+            </select>
+          </div>
+          <button type="submit" class="btn-rp btn-primary-rp"><i class="fa-solid fa-magnifying-glass"></i> Search</button>
+        </form>
+      </div>
+    </div>
+  </header>
+
+  <!-- ====== Live Properties Marketplace ====== -->
+  <main id="Rent_House" class="section-pad marketplace-section">
+    <div class="container-rp">
+      <div class="section-header">
+        <span class="section-eyebrow">Live From MySQL</span>
+        <h2 class="section-title">Discover Your Next Home</h2>
+        <p class="section-subtitle">Explore verified rental listings fetched directly from our database.</p>
+      </div>
+
+      <div class="filter-toolbar">
+        <form class="search_control" id="marketplaceSearchForm">
+          <div class="search_box">
+            <i class="fa-solid fa-magnifying-glass search_icon"></i>
+            <input class="search_bar" id="marketSearchInput" type="search" placeholder="Search by property name, location, or BHK..." aria-label="Search properties" />
+          </div>
+          <select class="filter-select" id="filterPrice" aria-label="Filter by price">
+            <option value="">All Prices</option>
+            <option value="30">Under $30/mo</option>
+            <option value="50">Under $50/mo</option>
+            <option value="100">Under $100/mo</option>
+          </select>
+          <select class="filter-select" id="filterBhk" aria-label="Filter by BHK">
+            <option value="">All BHK</option>
+            <option value="1BHK">1 BHK</option>
+            <option value="2BHK">2 BHK</option>
+            <option value="3BHK">3 BHK</option>
+          </select>
+          <select class="filter-select" id="sortListings" aria-label="Sort listings">
+            <option value="latest">Latest Listings</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+          </select>
+          <button class="search_btn" type="submit">Filter</button>
+        </form>
+      </div>
+
+      <section class="frod">
+        <div class="wrapper" id="propertyGrid"></div>
+      </section>
+
+      <div class="empty-state" id="emptyState">
+        <i class="fa-solid fa-house-circle-xmark"></i>
+        <h3>No properties found.</h3>
+        <p>Try adjusting your search filters to discover more homes.</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- ====== Why Choose Rental Pay ====== -->
+  <section class="section-pad features-section">
+    <div class="container-rp">
+      <div class="section-header">
+        <span class="section-eyebrow">Why Rental Pay</span>
+        <h2 class="section-title">Designed for Trust &amp; Simplicity</h2>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-certificate"></i></div>
+          <h3>Verified Rental Listings</h3>
+          <p>Thoughtfully curated homes with transparent pricing, room specs, and accurate location details.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-sliders"></i></div>
+          <h3>Easy Property Discovery</h3>
+          <p>Filter seamlessly by neighborhood, monthly budget, and BHK configuration in seconds.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-handshake"></i></div>
+          <h3>Direct Owner Connection</h3>
+          <p>Send enquiries and book property visits directly through your tenant dashboard.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+          <h3>Simple Rental Experience</h3>
+          <p>Role-based dashboards for Tenants, Property Owners, and Administrators.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== How It Works ====== -->
+  <section class="section-pad steps-section">
+    <div class="container-rp">
+      <div class="section-header">
+        <span class="section-eyebrow">Simple Process</span>
+        <h2 class="section-title">How It Works</h2>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-num">1</div>
+          <h3>Explore Properties</h3>
+          <p>Browse live listings with clear monthly pricing, room photos, and neighborhood details.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">2</div>
+          <h3>Connect With Owners</h3>
+          <p>Open any property to view specifications, send an enquiry, or request a visit date.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">3</div>
+          <h3>Find Your New Home</h3>
+          <p>Track approvals in your dashboard and settle into your ideal rental space.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Services Preview ====== -->
+  <section class="services section-pad" id="services">
+    <div class="container-rp">
+      <div class="section-header">
+        <span class="section-eyebrow">What We Offer</span>
+        <h2 class="section-title">Our Services</h2>
+      </div>
+      <div class="services-container">
+        <div class="services-box">
+          <div class="service-icon-wrap"><i class="fa-solid fa-house-user"></i></div>
+          <h3>Find a Rental Home</h3>
+          <p>Discover comfortable properties based on location, monthly budget, and room requirements.</p>
+          <a href="/pages/properties.html" class="btn_k">Browse Listings <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="services-box">
+          <div class="service-icon-wrap"><i class="fa-solid fa-house-chimney-medical"></i></div>
+          <h3>List Your Property</h3>
+          <p>Publish your house or room for rent, upload photos, and manage tenant enquiries.</p>
+          <a href="/pages/add-property.html" class="btn_k">Add Yours <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="services-box">
+          <div class="service-icon-wrap"><i class="fa-solid fa-hand-holding-heart"></i></div>
+          <h3>Community Support</h3>
+          <p>Support our child housing fund helping underprivileged children access safe shelter.</p>
+          <a href="#donate" class="btn_k" id="openDonateModal">Donate Now <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== CTA Banner ====== -->
+  <section class="cta-banner">
+    <div class="container-rp">
+      <h2>Ready to Find Your Next Home?</h2>
+      <p>Start exploring rental properties and discover a place that feels like home.</p>
+      <div class="cta-actions">
+        <a href="/pages/properties.html" class="btn-rp btn-gold-rp">Browse Properties</a>
+        <a href="/pages/add-property.html" class="btn-rp btn-outline-light">List Your Property</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Footer ====== -->
+  <footer class="footer">
+    <div class="foot-container">
+      <div class="row-f">
+        <div class="foot-brand">
+          <h3>Rental Pay</h3>
+          <p>Your trusted full-stack platform for hassle-free room and home rentals.</p>
+        </div>
+        <div class="foot-col">
+          <h4>Website</h4>
+          <ul>
+            <li><a href="/index.html">Home</a></li>
+            <li><a href="/pages/about.html">About</a></li>
+            <li><a href="/pages/services.html">Services</a></li>
+            <li><a href="/pages/properties.html">Rent Houses</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h4>Get Help</h4>
+          <ul>
+            <li><a href="#privacy" data-info="Privacy Policy">Privacy Policy</a></li>
+            <li><a href="#terms" data-info="Terms &amp; Conditions">Terms &amp; Conditions</a></li>
+            <li><a href="#payment" data-info="Payment Options">Payment Option</a></li>
+            <li><a href="#faqs" data-info="FAQs">FAQs</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h4>Developers</h4>
+          <ul>
+            <li><a href="/pages/about.html">Kayas Mishra</a></li>
+            <li><a href="/pages/about.html">Sneha Goyal</a></li>
+            <li><a href="/pages/about.html">Ritik Gupta</a></li>
+            <li><a href="/pages/about.html">Kajal Gupta</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h4>Follow Us</h4>
+          <div class="social-link-f">
+            <a href="https://github.com/KayasSecret" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="#social" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#social" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#social" aria-label="Discord"><i class="fa-brands fa-discord"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>&copy; 2026 Rental Pay (Team KRKS). All rights reserved.</span>
+        <span>Node.js + Express + Prisma + MySQL</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ====== Donate / Info Modal ====== -->
+  <div class="rp-modal" id="rpModal" role="dialog" aria-modal="true" aria-labelledby="rpModalTitle">
+    <div class="rp-modal-card">
+      <button class="rp-modal-close" id="rpModalClose" aria-label="Close modal"><i class="fa-solid fa-xmark"></i></button>
+      <h3 id="rpModalTitle" style="font-family: var(--font-display); color: var(--color-forest); margin-bottom: 0.75rem;">Community Support</h3>
+      <p id="rpModalBody" style="color: var(--color-text-muted); margin-bottom: 1.25rem;"></p>
+      <form id="donateForm" style="display:none; margin-bottom: 1rem;">
+        <div class="form-group-rp" style="margin-bottom:0.75rem;">
+          <label for="donateName">Your Name</label>
+          <input type="text" id="donateName" placeholder="Your name" required />
+        </div>
+        <div class="form-group-rp" style="margin-bottom:0.75rem;">
+          <label for="donateAmount">Amount ($)</label>
+          <input type="number" id="donateAmount" min="1" placeholder="10" required />
+        </div>
+        <div class="form-feedback" id="donateFeedback"></div>
+        <button type="submit" class="btn-rp btn-primary-rp" style="width:100%; margin-top:0.5rem;">Complete Donation</button>
+      </form>
+      <button type="button" class="btn-rp btn-outline-rp" id="rpModalOk" style="width:100%;">Close</button>
+    </div>
+  </div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/app.js"></script>
+  <script src="/js/properties.js"></script>
+</body>
+</html>

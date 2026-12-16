@@ -1,0 +1,175 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  ADMIN
+  OWNER
+  TENANT
+}
+
+enum PropertyStatus {
+  AVAILABLE
+  PENDING
+  RENTED
+  REJECTED
+}
+
+enum ImageType {
+  MAIN
+  ROOM
+}
+
+enum EnquiryStatus {
+  PENDING
+  RESPONDED
+  CLOSED
+}
+
+enum BookingStatus {
+  PENDING
+  APPROVED
+  REJECTED
+  CANCELLED
+}
+
+enum DonationStatus {
+  PENDING
+  COMPLETED
+  FAILED
+}
+
+model User {
+  id            Int        @id @default(autoincrement())
+  full_name     String     @db.VarChar(120)
+  email         String     @unique @db.VarChar(160)
+  phone         String?    @db.VarChar(30)
+  password_hash String     @db.VarChar(255)
+  role          Role       @default(TENANT)
+  created_at    DateTime   @default(now())
+
+  properties         Property[]
+  sent_enquiries     Enquiry[]  @relation("TenantEnquiries")
+  received_enquiries Enquiry[]  @relation("OwnerEnquiries")
+  favorites          Favorite[]
+  bookings           Booking[]
+  donations          Donation[]
+
+  @@map("users")
+}
+
+model Property {
+  id             Int            @id @default(autoincrement())
+  owner_id       Int
+  title          String         @db.VarChar(180)
+  description    String?        @db.Text
+  address        String         @db.VarChar(255)
+  city           String         @default("Satna") @db.VarChar(100)
+  state          String         @default("Madhya Pradesh") @db.VarChar(100)
+  property_type  String         @default("Apartment") @db.VarChar(80)
+  bhk            String         @db.VarChar(40)
+  floor          String?        @db.VarChar(50)
+  monthly_rent   Decimal        @db.Decimal(10, 2)
+  available_from DateTime?
+  status         PropertyStatus @default(AVAILABLE)
+  created_at     DateTime       @default(now())
+
+  owner     User            @relation(fields: [owner_id], references: [id], onDelete: Cascade)
+  images    PropertyImage[]
+  enquiries Enquiry[]
+  favorites Favorite[]
+  bookings  Booking[]
+
+  @@index([city, status])
+  @@index([monthly_rent])
+  @@index([owner_id])
+  @@map("properties")
+}
+
+model PropertyImage {
+  id          Int       @id @default(autoincrement())
+  property_id Int
+  image_url   String    @db.VarChar(500)
+  public_id   String?   @db.VarChar(255)
+  image_type  ImageType @default(ROOM)
+  created_at  DateTime  @default(now())
+
+  property Property @relation(fields: [property_id], references: [id], onDelete: Cascade)
+
+  @@index([property_id])
+  @@map("property_images")
+}
+
+model Enquiry {
+  id            Int           @id @default(autoincrement())
+  property_id   Int
+  tenant_id     Int?
+  owner_id      Int
+  visitor_name  String?       @db.VarChar(120)
+  visitor_email String?       @db.VarChar(160)
+  visitor_phone String?       @db.VarChar(30)
+  message       String        @db.Text
+  status        EnquiryStatus @default(PENDING)
+  created_at    DateTime      @default(now())
+
+  property Property @relation(fields: [property_id], references: [id], onDelete: Cascade)
+  tenant   User?    @relation("TenantEnquiries", fields: [tenant_id], references: [id], onDelete: SetNull)
+  owner    User     @relation("OwnerEnquiries", fields: [owner_id], references: [id], onDelete: Cascade)
+
+  @@index([property_id])
+  @@index([owner_id])
+  @@index([tenant_id])
+  @@map("enquiries")
+}
+
+model Favorite {
+  id          Int      @id @default(autoincrement())
+  user_id     Int
+  property_id Int
+  created_at  DateTime @default(now())
+
+  user     User     @relation(fields: [user_id], references: [id], onDelete: Cascade)
+  property Property @relation(fields: [property_id], references: [id], onDelete: Cascade)
+
+  @@unique([user_id, property_id])
+  @@map("favorites")
+}
+
+model Booking {
+  id           Int           @id @default(autoincrement())
+  property_id  Int
+  tenant_id    Int
+  booking_date DateTime
+  adults       Int           @default(1)
+  children     Int           @default(0)
+  profession   String?       @db.VarChar(80)
+  is_family    Boolean       @default(true)
+  status       BookingStatus @default(PENDING)
+  created_at   DateTime      @default(now())
+
+  property Property @relation(fields: [property_id], references: [id], onDelete: Cascade)
+  tenant   User     @relation(fields: [tenant_id], references: [id], onDelete: Cascade)
+
+  @@index([property_id])
+  @@index([tenant_id])
+  @@map("bookings")
+}
+
+model Donation {
+  id                Int            @id @default(autoincrement())
+  user_id           Int?
+  donor_name        String?        @db.VarChar(120)
+  amount            Decimal        @db.Decimal(10, 2)
+  payment_reference String         @unique @db.VarChar(120)
+  status            DonationStatus @default(COMPLETED)
+  created_at        DateTime       @default(now())
+
+  user User? @relation(fields: [user_id], references: [id], onDelete: SetNull)
+
+  @@map("donations")
+}

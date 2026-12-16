@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Services — Rental Pay</title>
+  <link rel="shortcut icon" href="/assets/images/data-image/logo-k.jpg" type="image/x-icon" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <nav class="nav scrolled" id="navbar">
+    <div class="nav-inner">
+      <a href="/index.html" class="head-f1"><img src="/assets/images/data-image/logo-k-removebg-preview.png" alt="Rental Pay" /><span>Rental Pay</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+      <div class="head-f2" id="navMenu">
+        <ul class="nav_btn">
+          <li><a href="/index.html">Home</a></li>
+          <li><a href="/pages/about.html">About</a></li>
+          <li><a href="/pages/services.html">Services</a></li>
+          <li><a href="/pages/properties.html">Rent Houses</a></li>
+          <li><a href="/pages/add-property.html">List Property</a></li>
+          <li><a class="kayas-btn" href="/pages/login.html"><i class="fa-regular fa-user"></i> Log In / Sign Up</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="services section-pad" style="padding-top: 7.5rem;">
+    <div class="container-rp">
+      <div class="section-header">
+        <span class="section-eyebrow">What We Offer</span>
+        <h1 class="section-title">Our Services</h1>
+        <p class="section-subtitle">Tailored solutions for tenants, property owners, and community support.</p>
+      </div>
+
+      <div class="services-container">
+        <div class="services-box">
+          <div class="service-icon-wrap"><i class="fa-solid fa-house-user"></i></div>
+          <h3>Find a Rental Home</h3>
+          <p>Discover properties based on location, monthly budget, and room requirements. Browse verified listings and send direct enquiries.</p>
+          <a href="/pages/properties.html" class="btn_k">Browse Listings <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <div class="services-box">
+          <div class="service-icon-wrap"><i class="fa-solid fa-house-chimney-medical"></i></div>
+          <h3>List Your Property</h3>
+          <p>Publish your house or room for rent, upload property images to cloud storage, and manage tenant visit requests.</p>
+          <a href="/pages/add-property.html" class="btn_k">Add Yours <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <div class="services-box">
+          <div class="service-icon-wrap"><i class="fa-solid fa-hand-holding-heart"></i></div>
+          <h3>Community Support</h3>
+          <p>Beyond rentals, we collect community funds to support underprivileged children who lack safe housing and shelter.</p>
+          <a href="#donate" class="btn_k" id="openDonateModal">Donate Now <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="rp-modal" id="rpModal" role="dialog" aria-modal="true" aria-labelledby="rpModalTitle">
+    <div class="rp-modal-card">
+      <button class="rp-modal-close" id="rpModalClose" aria-label="Close modal"><i class="fa-solid fa-xmark"></i></button>
+      <h3 id="rpModalTitle" style="font-family: var(--font-display); color: var(--color-forest); margin-bottom: 0.75rem;">Community Support</h3>
+      <p id="rpModalBody" style="color: var(--color-text-muted); margin-bottom: 1.25rem;"></p>
+      <form id="donateForm" style="display:none; margin-bottom: 1rem;">
+        <div class="form-group-rp" style="margin-bottom:0.75rem;">
+          <label for="donateName">Your Name</label>
+          <input type="text" id="donateName" placeholder="Your name" required />
+        </div>
+        <div class="form-group-rp" style="margin-bottom:0.75rem;">
+          <label for="donateAmount">Amount ($)</label>
+          <input type="number" id="donateAmount" min="1" placeholder="10" required />
+        </div>
+        <div class="form-feedback" id="donateFeedback"></div>
+        <button type="submit" class="btn-rp btn-primary-rp" style="width:100%; margin-top:0.5rem;">Complete Donation</button>
+      </form>
+      <button type="button" class="btn-rp btn-outline-rp" id="rpModalOk" style="width:100%;">Close</button>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="foot-container">
+      <div class="foot-bottom"><span>&copy; 2026 Rental Pay (Team KRKS). All rights reserved.</span></div>
+    </div>
+  </footer>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>

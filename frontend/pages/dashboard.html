@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard — Rental Pay</title>
+  <link rel="shortcut icon" href="/assets/images/data-image/logo-k.jpg" type="image/x-icon" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/dashboard.css" />
+</head>
+<body>
+  <nav class="nav scrolled" id="navbar">
+    <div class="nav-inner">
+      <a href="/index.html" class="head-f1"><img src="/assets/images/data-image/logo-k-removebg-preview.png" alt="Rental Pay" /><span>Rental Pay</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+      <div class="head-f2" id="navMenu">
+        <ul class="nav_btn">
+          <li><a href="/index.html">Home</a></li>
+          <li><a href="/pages/properties.html">Rent Houses</a></li>
+          <li><a href="/pages/add-property.html">List Property</a></li>
+          <li><a class="kayas-btn" href="/pages/dashboard.html">Dashboard</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="dash-main">
+    <div class="container-rp">
+      <div class="dash-header">
+        <div>
+          <span class="pill" id="dashRole">USER</span>
+          <h1 id="dashWelcome">Dashboard</h1>
+        </div>
+        <div class="dash-header-actions">
+          <a href="/pages/properties.html" class="btn-rp btn-outline-rp">Browse Properties</a>
+          <button type="button" class="btn-rp btn-primary-rp" id="logoutBtn"><i class="fa-solid fa-right-from-bracket"></i> Log Out</button>
+        </div>
+      </div>
+
+      <section class="dash-stats" id="dashStats"></section>
+      <section id="dashContent"></section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="foot-container">
+      <div class="foot-bottom"><span>&copy; 2026 Rental Pay (Team KRKS). All rights reserved.</span></div>
+    </div>
+  </footer>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/app.js"></script>
+  <script src="/js/dashboard.js"></script>
+</body>
+</html>

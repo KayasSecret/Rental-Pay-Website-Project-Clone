@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Property Details — Rental Pay</title>
+  <link rel="shortcut icon" href="/assets/images/data-image/logo-k-removebg-preview.png" type="image/x-icon" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/properties.css" />
+</head>
+<body>
+  <nav class="nav scrolled" id="navbar">
+    <div class="nav-inner">
+      <a href="/index.html" class="head-f1"><img src="/assets/images/data-image/logo-k-removebg-preview.png" alt="Rental Pay" /><span>Rental Pay</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+      <div class="head-f2" id="navMenu">
+        <ul class="nav_btn">
+          <li><a href="/index.html">Home</a></li>
+          <li><a href="/pages/about.html">About</a></li>
+          <li><a href="/pages/services.html">Services</a></li>
+          <li><a href="/pages/properties.html">Rent Houses</a></li>
+          <li><a class="kayas-btn" href="/pages/login.html"><i class="fa-regular fa-user"></i> Log In / Sign Up</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="card-info-c">
+    <div class="container-rp">
+      <a href="/pages/properties.html" class="back-link"><i class="fa-solid fa-arrow-left"></i> Back to Rent Houses</a>
+      <div class="details-header">
+        <div>
+          <span class="section-eyebrow">Verified Rental Property</span>
+          <h1 id="propTitle">Loading Property...</h1>
+          <p class="card-loc" id="propLocation"><i class="fa-solid fa-location-dot"></i> —</p>
+        </div>
+        <div class="details-price-badge" id="propPrice">$0 <span>/ month</span></div>
+      </div>
+
+      <div class="image-row" id="galleryRow">
+        <img src="/assets/images/house-image/room-1.jpg" alt="Room view" />
+        <img src="/assets/images/house-image/room-2.jpg" alt="Room view" />
+        <img src="/assets/images/house-image/room-3.jpg" alt="Room view" />
+      </div>
+    </div>
+  </section>
+
+  <main class="main_cont container-rp">
+    <div class="details-left">
+      <section class="more-info">
+        <h3>Property Overview</h3>
+        <p id="propDescription" style="color: var(--color-text-muted); margin-bottom: 1.25rem;"></p>
+        <div class="specs-grid">
+          <p><i class="fa-solid fa-location-dot"></i> <span><strong>Place:</strong> <span id="specPlace">—</span></span></p>
+          <p><i class="fa-solid fa-money-bill"></i> <span><strong>Price:</strong> <span id="specPrice">—</span></span></p>
+          <p><i class="fa-regular fa-square"></i> <span><strong>Rooms:</strong> <span id="specRooms">—</span></span></p>
+          <p><i class="fa-solid fa-stairs"></i> <span><strong>Floor:</strong> <span id="specFloor">—</span></span></p>
+          <p><i class="fa-solid fa-tag"></i> <span><strong>Available From:</strong> <span id="specDate">—</span></span></p>
+          <p><i class="fa-solid fa-user-check"></i> <span><strong>Owner:</strong> <span id="specOwner">—</span></span></p>
+        </div>
+      </section>
+
+      <div class="review_box">
+        <h4>Customer Reviews</h4>
+        <div class="cust_rev">
+          <ul class="revList">
+            <li><span>10/02/2024</span> Very nice property and smooth owner communication. <span>~ Ritik</span></li>
+          </ul>
+        </div>
+        <div class="add_rev">
+          <h4>Add Your Review</h4>
+          <input type="date" class="revdate" />
+          <textarea class="rev" rows="3" placeholder="Share your feedback..."></textarea>
+          <input class="custName" type="text" placeholder="Your Name" />
+          <button class="revAdd btn-rp btn-primary-rp" type="button">Add Review</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="details-right">
+      <form class="booking-form" id="bookingForm">
+        <h2>Contact Property Owner</h2>
+        <p class="booking-subtitle">Send an enquiry or request a property visit (logged-in tenants can book a visit date).</p>
+        <div class="elem-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" name="visitor_name" placeholder="Enter your name" required />
+        </div>
+        <div class="elem-group">
+          <label for="email">Your E-mail</label>
+          <input type="email" id="email" name="visitor_email" placeholder="Enter your email" required />
+        </div>
+        <div class="elem-group">
+          <label for="phone">Your Phone</label>
+          <input type="tel" id="phone" name="visitor_phone" placeholder="Enter your phone number" required />
+        </div>
+        <div class="elem-group">
+          <label for="visitDate">Preferred Visit Date (Optional)</label>
+          <input type="date" id="visitDate" name="booking_date" />
+        </div>
+        <div class="elem-group-row">
+          <div class="elem-group"><label for="adult">Adults</label><input type="number" id="adult" value="1" min="1" required /></div>
+          <div class="elem-group"><label for="child">Children</label><input type="number" id="child" value="0" min="0" required /></div>
+        </div>
+        <div class="elem-group">
+          <label for="room-selection">Profession</label>
+          <select id="room-selection">
+            <option value="Student">Student</option>
+            <option value="Engineer">Engineer</option>
+            <option value="Doctor">Doctor</option>
+            <option value="Teacher">Teacher</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+        <div class="check-k">
+          <input type="checkbox" id="flexCheckChecked" checked />
+          <label for="flexCheckChecked">Family</label>
+        </div>
+        <div class="elem-group">
+          <label for="message">Message</label>
+          <textarea id="message" rows="3" placeholder="Tell the owner about your move-in timeline..." required></textarea>
+        </div>
+        <div class="form-feedback" id="bookingFeedback"></div>
+        <button type="submit" class="btn-rp btn-primary-rp" style="width:100%;">Send Enquiry / Request Visit</button>
+      </form>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="foot-container">
+      <div class="foot-bottom"><span>&copy; 2026 Rental Pay (Team KRKS). All rights reserved.</span></div>
+    </div>
+  </footer>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/app.js"></script>
+  <script src="/js/property-details.js"></script>
+</body>
+</html>

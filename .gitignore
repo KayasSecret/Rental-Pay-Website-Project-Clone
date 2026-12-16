@@ -1,0 +1,9 @@
+node_modules/
+backend/node_modules/
+backend/.env
+.env
+backend/uploads/*
+!backend/uploads/.gitkeep
+*.log
+.DS_Store
+Thumbs.db

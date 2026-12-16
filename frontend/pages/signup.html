@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Create Account — Rental Pay</title>
+  <link rel="shortcut icon" href="/assets/images/data-image/logo-k.jpg" type="image/x-icon" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/auth.css" />
+</head>
+<body>
+  <nav class="nav scrolled" id="navbar">
+    <div class="nav-inner">
+      <a href="/index.html" class="head-f1"><img src="/assets/images/data-image/logo-k-removebg-preview.png" alt="Rental Pay" /><span>Rental Pay</span></a>
+      <div class="head-f2">
+        <ul class="nav_btn">
+          <li><a href="/index.html">Home</a></li>
+          <li><a href="/pages/properties.html">Rent Houses</a></li>
+          <li><a class="kayas-btn" href="/pages/login.html"><i class="fa-regular fa-user"></i> Sign In</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="auth-main">
+    <div class="auth-shell">
+      <aside class="auth-visual">
+        <div class="auth-brand">
+          <img src="/assets/images/data-image/logo-k-removebg-preview.png" alt="Rental Pay" />
+          <span>Rental Pay</span>
+        </div>
+        <div class="auth-visual-copy">
+          <h1>Create Your Rental Pay Account.</h1>
+          <p>Register as a Tenant to save favorites and request visits, or as an Owner to publish and manage rental listings.</p>
+        </div>
+        <div class="auth-visual-footer"><i class="fa-solid fa-shield-halved"></i><span>Instant account setup</span></div>
+      </aside>
+
+      <section class="auth-forms-panel container right-panel-active" id="container">
+        <div class="form-container sign-up-container" style="display:block;">
+          <form class="sign_up auth-form">
+            <h2>Create Account</h2>
+            <p class="auth-sub">Already registered? <a href="/pages/login.html" style="color:var(--color-olive); font-weight:600;">Sign In</a></p>
+            <div class="auth-field"><label for="signupName">Full Name</label><input type="text" id="signupName" required /></div>
+            <div class="auth-field"><label for="signupEmail">Email Address</label><input type="email" id="signupEmail" required /></div>
+            <div class="auth-field"><label for="signupPhone">Phone</label><input type="tel" id="signupPhone" /></div>
+            <div class="auth-field">
+              <label for="signupRole">Role</label>
+              <select id="signupRole" style="width:100%; padding:0.8rem 1rem; border:1px solid var(--color-border); border-radius:var(--radius-sm); background:var(--color-ivory);">
+                <option value="TENANT">Tenant</option>
+                <option value="OWNER">Owner</option>
+              </select>
+            </div>
+            <div class="auth-field">
+              <label for="signupPassword">Password</label>
+              <div class="input-wrap">
+                <input type="password" id="signupPassword" required />
+                <button type="button" class="toggle-password"><i class="fa-regular fa-eye"></i></button>
+              </div>
+            </div>
+            <div class="form-feedback" id="signupFeedback"></div>
+            <button class="loginBtn" type="submit" style="margin-top:0.75rem;">Sign Up</button>
+          </form>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/app.js"></script>
+  <script src="/js/auth.js"></script>
+</body>
+</html>

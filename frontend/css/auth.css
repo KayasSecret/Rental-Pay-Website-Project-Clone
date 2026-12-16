@@ -29,7 +29,7 @@
   position: relative;
   background:
     linear-gradient(155deg, rgba(16, 41, 37, 0.9) 0%, rgba(24, 59, 53, 0.78) 100%),
-    url('/Images/house-image/k2.jpg') center/cover no-repeat;
+    url('/assets/images/house-image/k2.jpg') center/cover no-repeat;
   color: var(--color-white);
   padding: 3rem 2.5rem;
   display: flex;
