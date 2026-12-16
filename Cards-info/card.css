@@ -1,218 +1,331 @@
+/* ==========================================================================
+   RENTAL PAY — PROPERTY DETAILS PAGE STYLES
+   ========================================================================== */
+
+.card-info-c {
+  padding: 7.5rem 0 2.5rem;
+  background: var(--color-ivory);
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-forest);
+  margin-bottom: 1.25rem;
+}
+
+.back-link:hover {
+  color: var(--color-olive);
+}
+
+.details-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.details-header h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.5vw, 2.75rem);
+  color: var(--color-forest);
+  margin-bottom: 0.35rem;
+}
+
+.details-price-badge {
+  background: var(--color-forest);
+  color: var(--color-white);
+  padding: 0.85rem 1.5rem;
+  border-radius: var(--radius-md);
+  font-size: 1.5rem;
+  font-weight: 700;
+  box-shadow: var(--shadow-sm);
+}
+
+.details-price-badge span {
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: var(--color-gold-light);
+}
+
+/* Gallery Grid */
 .image-row {
-    display: flex; 
-    float: left;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center; 
-    padding-bottom: 1rem;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
 }
 
 .image-row img {
-    width: 400px;
-    height: 300px;
-    border-radius: 13px;
-    box-shadow: 4px 7px 7px;
-    margin-right: 2rem;
-    margin-bottom: 2rem;
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-smooth);
 }
 
-.card-info-c h1 {
-    height: 3rem;
-    text-align: center;
-    margin-top: 2.5rem;
+.image-row img:hover {
+  transform: scale(1.02);
 }
 
-/* ===== Card Rooms Information ===== */
-
-.card-det {
-    height: fit-content;
-    width: 50vw;
-    margin-left: 10vw;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-evenly;
+/* Two-Column Details Layout */
+.main_cont {
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr;
+  gap: 2.5rem;
+  padding: 2rem 1.5rem 5rem;
+  align-items: start;
 }
 
-.more-info{
-    color: white;
-    background-color: rgb(0, 129, 129);
-    padding: 1rem;
-    border-radius: 1rem;
-    align-items: center;
-    box-shadow: 8px 8px 8px #474747;
+.details-left {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
 }
 
-.more-info h3 {
-    margin-left: 5rem;
-    font-weight: 900;
+.more-info,
+.review_box {
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 2rem;
+  box-shadow: var(--shadow-sm);
 }
 
-.more-info p {
-    color: rgb(243, 243, 243);
-    font-weight: 100;
-    padding: 0rem 2rem 0 2rem;
-    font-size: 1.3rem;
+.more-info h3,
+.review_box h4 {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  color: var(--color-forest);
+  margin-bottom: 1.25rem;
 }
 
-/* ====== Form Control ======= */
+.specs-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.specs-grid p {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.85rem 1rem;
+  background: var(--color-ivory);
+  border-radius: var(--radius-sm);
+  font-size: 0.95rem;
+  color: var(--color-charcoal);
+}
+
+.specs-grid p i {
+  color: var(--color-olive);
+  font-size: 1.05rem;
+}
+
+.amenities-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-top: 1.25rem;
+}
+
+.amenity-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: rgba(24, 59, 53, 0.08);
+  color: var(--color-forest);
+  padding: 0.45rem 0.9rem;
+  border-radius: var(--radius-pill);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+/* Reviews */
+.cust_rev ul li {
+  padding: 0.9rem 1rem;
+  background: var(--color-ivory);
+  border-radius: var(--radius-sm);
+  margin-bottom: 0.75rem;
+  font-size: 0.94rem;
+  color: var(--color-charcoal);
+  border-left: 3px solid var(--color-gold);
+}
+
+.cust_rev ul li span {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--color-olive);
+}
+
+.add_rev {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.add_rev h4,
+.add_rev h5 {
+  font-size: 1.05rem;
+  color: var(--color-forest);
+  margin-bottom: 0.25rem;
+}
+
+.add_rev input,
+.add_rev textarea {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-ivory);
+  font-size: 0.94rem;
+}
+
+/* Right Column Contact Form */
+.details-right {
+  position: sticky;
+  top: 96px;
+}
+
 .booking-form {
-    width:50vw;
-    margin-left: 10vw;
-    padding: 2.5rem;
-    background: #6e783e;
-    border-radius: 1%;
-    color: aliceblue;
-    box-shadow: 8px 8px 8px #474747;
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  box-shadow: var(--shadow-md);
 }
-  
+
+.booking-form h2 {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  color: var(--color-forest);
+  margin-bottom: 0.35rem;
+}
+
+.booking-subtitle {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+  margin-bottom: 1.5rem;
+}
+
 .elem-group {
-    margin: 10px 0rem;
+  margin-bottom: 1rem;
 }
-  
-.elem-group.inlined {
-    width: 49%;
-    float: left;
-    margin-left: 1%;
+
+.elem-group-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.85rem;
 }
-  
+
 .elem-group label {
-    display: block;
-    padding-bottom: 10px;
-    font-size: 1.25em;
-}
-  
-.elem-group input, select, textarea {
-    border-radius: 10px;
-    box-sizing: border-box;
-    font-size: 1.25em;
-    width: 100%;
-    padding: 10px;
-    color: rgb(0, 0, 0);
+  display: block;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--color-charcoal);
+  margin-bottom: 0.35rem;
 }
 
-.elem-group.inlined input {
-    width: 95%;
-    display: inline-block;
-}
-  
-textarea {
-    height: 250px;
-}
-  
-hr {
-    border: 1px dotted black;
-}
-  
-button {
-    height: 50px;
-    background: orange;
-    border: none;
-    color: white;
-    font-size: 1.25em;
-    font-family: 'Nanum Gothic';
-    border-radius: 4px;
-    cursor: pointer;
-    padding: 0 12px;
-}
-  
-button:hover {
-    background: #009225;
+.elem-group input,
+.elem-group select,
+.elem-group textarea {
+  width: 100%;
+  padding: 0.75rem 0.95rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-ivory);
+  font-size: 0.93rem;
+  color: var(--color-charcoal);
 }
 
-/* ========= Owner Plating (Balmukund Rastogi) ========  */
+.elem-group input:focus,
+.elem-group select:focus,
+.elem-group textarea:focus {
+  outline: none;
+  border-color: var(--color-forest);
+  background: var(--color-white);
+}
 
+.check-k {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin-bottom: 1rem;
+  font-size: 0.92rem;
+}
+
+/* Founder / Owner Testimonial */
 .contain-rev {
-    height: 100vh;
-    width: 100%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    background-color: #006cb9; 
-}
-
-.contain-rev span {
-    color: rgb(247, 0, 0);
+  background: var(--color-forest);
+  color: var(--color-white);
+  padding: 4.5rem 1.5rem;
 }
 
 .rev-test {
-    position: relative;
-    max-width: 56.25rem;
-    width: 100%;
-    padding: 50px 0;
-}
-
-.rev-test img {
-    height: 20rem;
-    width: 20rem;
-    object-fit: cover;
-    border-radius: 50%;
+  max-width: 820px;
+  margin: 0 auto;
+  text-align: center;
 }
 
 .rev-test .slide {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-direction: column;
-    row-gap: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
 }
 
-.slide p {
-    text-align: center;
-    padding: 0 5px;
-    font-size: 20px;
-    font-weight: 400;
-    color: #ffffff;
-} 
+.rev-test img {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--color-gold);
+}
 
-.slide .details-rev {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+.rev-test .slide p {
+  font-size: 1.05rem;
+  color: rgba(255, 255, 255, 0.88);
+  line-height: 1.7;
 }
 
 .details-rev .rev-name {
-    font-size: 20px;
-    font-weight: 600;
-    color: #ffffff;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-gold-light);
 }
 
 .details-rev .rev-place {
-    font-size: 16px;
-    font-weight: 400;
-    color: #fffefe;
-    margin-right: 1rem;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.72);
 }
 
-/* ======= Review Section ======== */
+@media (max-width: 992px) {
+  .main_cont {
+    grid-template-columns: 1fr;
+  }
 
-.review_box{
-    width: 35vw;
-    height: 89rem;
-    background-color:rgb(141, 140, 140);
-    float: right;
-    border-radius: 1rem;
-    margin-right: 1vw ;
-    padding: 1rem;
-    box-shadow: 8px 8px 8px #474747;
+  .details-right {
+    position: static;
+  }
+
+  .image-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
-.review_box h4{
-    text-align: center;
-    color: white;
-}
-
-.cust_rev ul li {
-    list-style: none;
-    padding: 0.8rem;
-}
-
-.add_rev input{
-    padding: 0.5rem;
-    margin: 0.5rem;
-    border-radius: 0.5rem;
-}
-
-.add_rev textarea{
-    height: fit-content;
-    margin-left: 0.5rem;
+@media (max-width: 600px) {
+  .image-row,
+  .specs-grid,
+  .elem-group-row {
+    grid-template-columns: 1fr;
+  }
 }

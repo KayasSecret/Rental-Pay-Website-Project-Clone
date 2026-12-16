@@ -1,280 +1,627 @@
-<!-- ============== Hackathon Project ================ -->
-<!-- ========  KSRK Web Development (Rent Room Clone)======== -->
-<!-- =========== a.Kayas Mishra (Frontend) =========== -->
-<!-- =========== b.Sneha Goyal (Frontend) ============ -->
-<!-- =========== c.Ritik Gupta (Backend) ============= -->
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rent Pay - The rental house</title>
-    <!--Bootstrap Link (CDN)-->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rental Pay — Premium Real Estate &amp; Rental Platform</title>
 
-    <!--Normal CSS file-->
-    <link rel="stylesheet" href="style.css">
-    
-    <!--Logo-->
-    <link rel="shortcut icon" href="/Images/data-image/logo-k.jpg" type="image/x-icon">
+  <!-- Favicon -->
+  <link rel="shortcut icon" href="/Images/data-image/logo-k.jpg" type="image/x-icon" />
 
-    <!--Google Fonts-->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
 
-    <!--Font Awesome-->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
 
-    <!--Box IconLink -->
-    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
-
+  <!-- Design System CSS -->
+  <link rel="stylesheet" href="/style.css" />
 </head>
 <body>
-   <header id="Home"> 
-        <!-- ====== Navigation Section ======= -->
-        <nav class="nav" data-spy="affix">
-            <div class="head-f1">
-               <img src="Images/data-image/logo-k-removebg-preview.png"> Rental Pay
-            </div>
-            <div class="head-f2">
-                <ul class="nav_btn">
-                    <li><a href="#Home">Home</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#services">Services</a></li>
-                    <li><a href="#Rent_House">RentHouse</a></li>
-                    <li><a class="btn btn-success kayas-btn" href = "/Login-Page/login.html"> Log in/Sign Up</a></li>
-                </ul>
-            </div>
-        </nav>
-        <br>
-        
-        <!-- ====== Home Section ====== -->
-        <div class="head_cont">
-            <div class="tagline">
-                <div class="heading">
-                    <h1>We Let , You Live</h1>
-                </div>
-                <div class="description">
-                    <p>Hello! Welcome to our rental property web page. We are here to provide you with an experience of feeling at home. Our platform is designed to make it easy for you to reach your dream home.</p>
-                </div>
-                <div class="learn"><a href="#services" class="btn btn-success btn-sne">Learn More</a></div>
-            </div>
-            <div class="home-img"></div>
-        </div>
-    </header>
 
-    <!-- ====== About Section ====== -->
-    <section class="about" id="about">
-        <div class="about-img">
-          <img src="/Images/data-image/about-img.png" alt="about">
-        </div>
-        <div class="about-content">
-          <h2 class="heading-ab">About <span>Us</span></h2>
-          <h3>Rental Pay</h3>
-          <p>Welcome to Rental Rover, your ultimate destination for finding the perfect rental property tailored to your needs. Whether you're seeking a cozy apartment in the heart of the city or a spacious suburban home, we're here to make your search easier and more efficient.
+  <!-- ====== Navigation Section ====== -->
+  <nav class="nav" id="navbar">
+    <div class="nav-inner">
+      <a href="#Home" class="head-f1">
+        <img src="/Images/data-image/logo-k-removebg-preview.png" alt="Rental Pay Logo" />
+        <span>Rental Pay</span>
+      </a>
 
-            We understand that finding the right place to call home is a significant decision. That's why we've curated a comprehensive platform that connects renters with landlords, streamlining the process and ensuring a seamless experience for all.</p>
-        <a href="#services" class="btn-ab">Read More</a>
-        </div>
-    </section>
-    <br>
- 
-    <!-- ====== Services section design ====== -->
-    <section class="services" id="services">
-      <h2 class="head_serv">Our Services</h2>
-        <div class="services-container">
-          <div class="services-box">
-            <i class="fa-solid fa-house-user"></i>
-            <h3>Do you want a House on Rent?</h3>
-            <p>Welcome to our web site! "Rent Pay" Rental Homes, we specialize in providing comfortable and convenient rental housing solutions tailored to meet your needs. With a passion for helping individuals find their ideal living spaces.</p>  
-            <a href="#Rent_House" class="btn_k">Read More</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <div class="head-f2" id="navMenu">
+        <ul class="nav_btn">
+          <li><a href="#Home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#Rent_House">Rent Houses</a></li>
+          <li><a class="kayas-btn" href="/Login-Page/login.html"><i class="fa-regular fa-user"></i> Log In / Sign Up</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ====== Hero Section ====== -->
+  <header id="Home" class="hero-rp">
+    <div class="container-rp">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <span class="hero-badge"><i class="fa-solid fa-shield-halved"></i> Verified Rental Marketplace</span>
+          <h1 class="hero-title">Find Your Perfect Place to Call Home.</h1>
+          <p class="hero-desc">
+            Discover beautiful rental properties, connect with trusted property owners, and experience a simpler way to find your next home.
+          </p>
+          <div class="hero-actions">
+            <a href="#Rent_House" class="btn-rp btn-gold-rp">Explore Properties <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="#newEntry" class="btn-rp btn-outline-light">List Your Property</a>
           </div>
-
-          <div class="services-box">
-            <i class="fa-solid fa-house"></i>
-            <h3>Do you want to rent out your house?</h3>
-            <p>Welcome to our web site! If you also want to give your house on rent then you have come to the right place. We would be happy if we can help you a little. For more information click on the button below. Thank you for visiting our webiste.</p>
-            <a href="#newEntry" class="btn_k">Add Yours</a>
-          </div>
-
-          <div class="services-box" style="flex-grow: 2;">
-            <i class="fa-solid fa-coins"></i>
-            <h3>Donate something for poor childrens</h3>
-            <p>Apart from this website, we are also trying to do some good work. In which we are collecting some funds which we can use for those children who do not have money for house and they have to survive in hut. Please join us in this good cause.</p>
-            <a href="#" class="btn_k">Donate</a>
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <strong>500+</strong>
+              <span>Verified Homes</span>
+            </div>
+            <div class="hero-stat">
+              <strong>100%</strong>
+              <span>Direct Owner Connect</span>
+            </div>
+            <div class="hero-stat">
+              <strong>4.9/5</strong>
+              <span>Tenant Satisfaction</span>
+            </div>
           </div>
         </div>
-    </section>
-    
-    <!-- ====== Rent House Section ====== -->
-    <br> 
-    <main id="Rent_House">
-        <h2 class="main_heading ">Rent Houses</h2>
-        <form class="search_control">
-            <div class="search_box">
-                <i class="fa-solid fa-magnifying-glass search_icon"></i>
-                <input class="search_bar" type="search" placeholder="Search on location / Price / Room" aria-label="Search">
+
+        <div class="hero-visual-card">
+          <img src="/Images/data-image/myHome.png" alt="Modern Rental Residence" />
+          <div class="hero-floating-tag">
+            <div>
+              <h4>Featured Residence</h4>
+              <p><i class="fa-solid fa-location-dot"></i> Civil Line, Satna • 2BHK</p>
             </div>
-            <button class="search_btn" type="submit">Search</button>
+            <div class="hero-floating-price">$59<span>/mo</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Property Search Component -->
+      <div class="hero-search-wrap">
+        <form class="hero-search-form" id="heroSearchForm">
+          <div class="search-field">
+            <label for="heroLocation">Location</label>
+            <input type="text" id="heroLocation" placeholder="e.g. Civil Line, Satna" />
+          </div>
+          <div class="search-field">
+            <label for="heroType">Property Type</label>
+            <select id="heroType">
+              <option value="">All Types</option>
+              <option value="Apartment">Apartment</option>
+              <option value="Independent House">Independent House</option>
+              <option value="Villa">Villa</option>
+            </select>
+          </div>
+          <div class="search-field">
+            <label for="heroBudget">Monthly Budget</label>
+            <select id="heroBudget">
+              <option value="">Any Budget</option>
+              <option value="30">Up to $30 / mo</option>
+              <option value="50">Up to $50 / mo</option>
+              <option value="100">Up to $100 / mo</option>
+            </select>
+          </div>
+          <div class="search-field">
+            <label for="heroBhk">Bedrooms (BHK)</label>
+            <select id="heroBhk">
+              <option value="">Any BHK</option>
+              <option value="1BHK">1 BHK</option>
+              <option value="2BHK">2 BHK</option>
+              <option value="3BHK">3 BHK</option>
+            </select>
+          </div>
+          <button type="submit" class="btn-rp btn-primary-rp"><i class="fa-solid fa-magnifying-glass"></i> Search</button>
         </form>
-        <br>
-        <section class="frod">
-            <div class="wrapper">
-                <div class="card-s">
-                    <img src="Images/house-image/k1.jpg" alt="">
-                    <div class="info">
-                        <h1>Kayas Home</h1>
-                        <p>Rent House Price : $29</p>
-                        <p> <i class="fa-solid fa-location-dot"></i> North Pateri , Satna</p>
-                        <p>Room : 2BHK</p>
-                        <a href="/Cards-info/card.html" class="btn">Read More</a>
-                    </div>
-                </div>
-                <div class="card-s">
-                    <img src="Images/house-image/k2.jpg" alt="">
-                    <div class="info">
-                        <h1>Sneha & Kajal House</h1>
-                        <p>Rent House Price : $23</p>
-                        <p> <i class="fa-solid fa-location-dot"></i> Gadhiya Tola , Satna</p>
-                        <p>Room : 2BHK</p>
-                        <a href="/Cards-info/card.html"  class="btn">Read More</a>
-                    </div>
-                </div>
-                <div class="card-s">
-                    <img src="Images/house-image/k3.jpg" alt="">
-                    <div class="info">
-                        <h1>Ritik House</h1>
-                        <p>Rent House Price : $59</p>
-                        <p> <i class="fa-solid fa-location-dot"></i> Civil Line , Satna</p>
-                        <p>Room : 2BHK</p>
-                        <a href="/Cards-info/card.html"  class="btn">Read More</a>
-                    </div>
-                </div>
-                <div class="card-s">
-                    <img src="Images/house-image/k1.jpg" alt="">
-                    <div class="info">
-                        <h1>Abhishek House</h1>
-                        <p>Rent House Price : $26</p>
-                        <p> <i class="fa-solid fa-location-dot"></i> Mukhtyarganj , Satna</p>
-                        <p>Room : 2BHK</p>
-                        <a href="/Cards-info/card.html"  class="btn">Read More</a>
-                    </div>
-                </div>
-                <div class="card-s">
-                    <img src="Images/house-image/k2.jpg" alt="">
-                    <div class="info">
-                        <h1>Ekta House</h1>
-                        <p>Rent House Price : $50</p>
-                        <p> <i class="fa-solid fa-location-dot"></i> Bus Stand , Satna</p>
-                        <p>Room : 2BHK</p>
-                        <a href="/Cards-info/card.html"  class="btn">Read More</a>
-                    </div>
-                </div>
-                <div class="card-s">
-                    <img src="Images/house-image/k3.jpg" alt="">
-                    <div class="info">
-                        <h1>Shivangi House</h1>
-                        <p>Rent House Price : $40</p>
-                        <p> <i class="fa-solid fa-location-dot"></i> Nazirabad , Satna</p>
-                        <p>Room : 2BHK</p>
-                        <a href="ocard.html"  class="btn">Read More</a>
-                    </div>
-                </div>
-            </div>
-        </section>
+      </div>
+    </div>
+  </header>
 
-        <!-- ====== Entry Section ====== -->
-        <section class="newEntry" id="newEntry">
-            <h2>Add Your House Information</h2>
-            <form class="newEnt-Form" action="/" method="POST">
-                <label for="name"></label>
-                <input type="text" name="name" id="name" placeholder="Full Name" required>
-                
-                <label for="email"></label>
-                <input type="email" name="email" id="email" placeholder="Email Address" required >
-                
-                <label for="contact"></label>
-                <input type="phone" name="phone" id="contact" placeholder="Contact number" required>
-                
-                <label for="address"></label>
-                <input type="text" name="address" id="address" placeholder="Address" required>
-                
-                <label for="rooms"></label>
-                <input type="text" name="rooms" id="room" placeholder="Rooms(BHK)" required>
-                
-                <label for="price"></label>
-                <input type="text" name="price" id="price" placeholder="Price of room/month" required>
-                
-                <label for="floor"></label>
-                <input type="text" name="floor" id="floor" placeholder="Floor " required>
-                
-                <label for="registration_date"></label>
-                <input type="date" name="booking" id="reg_date" placeholder="registration date" required>
-            
-                <p class="Housefile">
-                    <label for="house_img">Upload House Image (Max-1): </label>
-                    <input type="file" name="house_img" id="homefile" class="file">
-                </p>
-                <p class="Roomfiles">
-                    <label for="room_img">Upload Room Images (Max-6):</label>
-                    <input type="file" name="room_img" id="roomfiles" class="file" multiple="multiple" >
-                </p>
-                <button class="newEnt-btn" onclick=" addCard();  event.preventDefault();" type="submit">Upload</button>
-            </form>
-        </section>
-        <br> 
-    </main>
+  <!-- ====== Rent Houses / Featured Properties Marketplace ====== -->
+  <main id="Rent_House" class="section-pad marketplace-section">
+    <div class="container-rp">
+      <div class="section-header">
+        <span class="section-eyebrow">Curated Listings</span>
+        <h2 class="section-title">Discover Your Next Home</h2>
+        <p class="section-subtitle">Explore thoughtfully listed rental properties and find a home that matches your lifestyle and budget.</p>
+      </div>
 
-    <!-- ====== Footer Section ====== -->
-    <footer class="footer">
-        <div class="foot-container">
-            <div class="row-f">
-                <div class="foot-col">
-                    <h4>Webiste</h4>
-                    <ul>
-                       <li><a href="#Home">Home</a></li>
-                       <li><a href="#about">About</a></li>
-                       <li><a href="#services">Services</a></li>
-                       <li><a href="#Rent_House">RentHouse</a></li>
-                    </ul>
-                </div>
-                <div class="foot-col">
-                    <h4>Get Help</h4>
-                    <ul>
-                       <li><a href="#">Privacy</a></li>
-                       <li><a href="#">Terms & Condition</a></li>
-                       <li><a href="#">Payment Option</a></li>
-                       <li><a href="#">FAQs</a></li>
-                    </ul>
-                </div>
-                <div class="foot-col">
-                    <h4>Developers</h4>
-                    <ul>
-                       <li><a href="#">Kayas Mishra</a></li>
-                       <li><a href="#">Sneha Goyal</a></li>
-                       <li><a href="#">Ritik Gupta</a></li>
-                       <li><a href="#">Kajal Gupta</a></li>
-                    </ul>
-                </div>
-                <div class="foot-col">
-                    <h4>Follow Us</h4>
-                    <div class="social-link-f">
-                        <a href="#"><i class="fa-brands fa-github"></i></a>
-                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
-                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
-                        <a href="#"><i class="fa-brands fa-discord"></i></a>
-                    </div>
-                    <div class="img-foot"></div>
-                </div>
+      <!-- Advanced Filter & Search Toolbar -->
+      <div class="filter-toolbar">
+        <form class="search_control" id="marketplaceSearchForm">
+          <div class="search_box">
+            <i class="fa-solid fa-magnifying-glass search_icon"></i>
+            <input class="search_bar" id="marketSearchInput" type="search" placeholder="Search by property name, location, price, or BHK..." aria-label="Search properties" />
+          </div>
+          <select class="filter-select" id="filterPrice" aria-label="Filter by price">
+            <option value="">All Prices</option>
+            <option value="30">Under $30/mo</option>
+            <option value="50">Under $50/mo</option>
+            <option value="100">Under $100/mo</option>
+          </select>
+          <select class="filter-select" id="filterBhk" aria-label="Filter by BHK">
+            <option value="">All BHK</option>
+            <option value="1BHK">1 BHK</option>
+            <option value="2BHK">2 BHK</option>
+            <option value="3BHK">3 BHK</option>
+          </select>
+          <select class="filter-select" id="sortListings" aria-label="Sort listings">
+            <option value="latest">Latest Listings</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+          </select>
+          <button class="search_btn" type="submit">Filter</button>
+        </form>
+      </div>
+
+      <!-- 3-Column Property Grid -->
+      <section class="frod">
+        <div class="wrapper" id="propertyGrid">
+          <article class="card-s" data-name="Kayas Home" data-location="North Pateri, Satna" data-price="29" data-bhk="2BHK" data-type="Independent House">
+            <div class="card-media">
+              <img src="/Images/house-image/k1.jpg" alt="Kayas Home" loading="lazy" />
+              <span class="card-badge-status">Available</span>
+              <button class="card-fav-btn" type="button" aria-label="Save Kayas Home to favorites"><i class="fa-regular fa-heart"></i></button>
             </div>
+            <div class="info">
+              <div class="card-price-row">
+                <div class="card-price">$29 <span>/ month</span></div>
+                <span class="card-type-pill">Independent House</span>
+              </div>
+              <h1>Kayas Home</h1>
+              <p class="card-loc"><i class="fa-solid fa-location-dot"></i> North Pateri, Satna</p>
+              <div class="card-meta-row">
+                <span><i class="fa-solid fa-bed"></i> 2BHK</span>
+                <span><i class="fa-solid fa-stairs"></i> Ground Floor</span>
+                <span><i class="fa-solid fa-user-check"></i> Kayas</span>
+              </div>
+              <a href="/Cards-info/card.html?title=Kayas%20Home&price=29&location=North%20Pateri%2C%20Satna&bhk=2BHK&floor=Ground&owner=Kayas%20Mishra&img=/Images/house-image/k1.jpg" class="btn">View Details <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+
+          <article class="card-s" data-name="Sneha & Kajal House" data-location="Gadhiya Tola, Satna" data-price="23" data-bhk="2BHK" data-type="Apartment">
+            <div class="card-media">
+              <img src="/Images/house-image/k2.jpg" alt="Sneha &amp; Kajal House" loading="lazy" />
+              <span class="card-badge-status">Available</span>
+              <button class="card-fav-btn" type="button" aria-label="Save Sneha and Kajal House to favorites"><i class="fa-regular fa-heart"></i></button>
+            </div>
+            <div class="info">
+              <div class="card-price-row">
+                <div class="card-price">$23 <span>/ month</span></div>
+                <span class="card-type-pill">Apartment</span>
+              </div>
+              <h1>Sneha &amp; Kajal House</h1>
+              <p class="card-loc"><i class="fa-solid fa-location-dot"></i> Gadhiya Tola, Satna</p>
+              <div class="card-meta-row">
+                <span><i class="fa-solid fa-bed"></i> 2BHK</span>
+                <span><i class="fa-solid fa-stairs"></i> 1st Floor</span>
+                <span><i class="fa-solid fa-user-check"></i> Sneha &amp; Kajal</span>
+              </div>
+              <a href="/Cards-info/card.html?title=Sneha%20%26%20Kajal%20House&price=23&location=Gadhiya%20Tola%2C%20Satna&bhk=2BHK&floor=1st%20Floor&owner=Sneha%20Goyal&img=/Images/house-image/k2.jpg" class="btn">View Details <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+
+          <article class="card-s" data-name="Ritik House" data-location="Civil Line, Satna" data-price="59" data-bhk="2BHK" data-type="Villa">
+            <div class="card-media">
+              <img src="/Images/house-image/k3.jpg" alt="Ritik House" loading="lazy" />
+              <span class="card-badge-status">Available</span>
+              <button class="card-fav-btn" type="button" aria-label="Save Ritik House to favorites"><i class="fa-regular fa-heart"></i></button>
+            </div>
+            <div class="info">
+              <div class="card-price-row">
+                <div class="card-price">$59 <span>/ month</span></div>
+                <span class="card-type-pill">Villa</span>
+              </div>
+              <h1>Ritik House</h1>
+              <p class="card-loc"><i class="fa-solid fa-location-dot"></i> Civil Line, Satna</p>
+              <div class="card-meta-row">
+                <span><i class="fa-solid fa-bed"></i> 2BHK</span>
+                <span><i class="fa-solid fa-stairs"></i> Ground Floor</span>
+                <span><i class="fa-solid fa-user-check"></i> Ritik Gupta</span>
+              </div>
+              <a href="/Cards-info/card.html?title=Ritik%20House&price=59&location=Civil%20Line%2C%20Satna&bhk=2BHK&floor=Ground&owner=Ritik%20Gupta&img=/Images/house-image/k3.jpg" class="btn">View Details <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+
+          <article class="card-s" data-name="Abhishek House" data-location="Mukhtyarganj, Satna" data-price="26" data-bhk="2BHK" data-type="Apartment">
+            <div class="card-media">
+              <img src="/Images/house-image/k1.jpg" alt="Abhishek House" loading="lazy" />
+              <span class="card-badge-status">Available</span>
+              <button class="card-fav-btn" type="button" aria-label="Save Abhishek House to favorites"><i class="fa-regular fa-heart"></i></button>
+            </div>
+            <div class="info">
+              <div class="card-price-row">
+                <div class="card-price">$26 <span>/ month</span></div>
+                <span class="card-type-pill">Apartment</span>
+              </div>
+              <h1>Abhishek House</h1>
+              <p class="card-loc"><i class="fa-solid fa-location-dot"></i> Mukhtyarganj, Satna</p>
+              <div class="card-meta-row">
+                <span><i class="fa-solid fa-bed"></i> 2BHK</span>
+                <span><i class="fa-solid fa-stairs"></i> 2nd Floor</span>
+                <span><i class="fa-solid fa-user-check"></i> Abhishek</span>
+              </div>
+              <a href="/Cards-info/card.html?title=Abhishek%20House&price=26&location=Mukhtyarganj%2C%20Satna&bhk=2BHK&floor=2nd%20Floor&owner=Abhishek&img=/Images/house-image/k1.jpg" class="btn">View Details <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+
+          <article class="card-s" data-name="Ekta House" data-location="Bus Stand, Satna" data-price="50" data-bhk="2BHK" data-type="Independent House">
+            <div class="card-media">
+              <img src="/Images/house-image/k2.jpg" alt="Ekta House" loading="lazy" />
+              <span class="card-badge-status">Available</span>
+              <button class="card-fav-btn" type="button" aria-label="Save Ekta House to favorites"><i class="fa-regular fa-heart"></i></button>
+            </div>
+            <div class="info">
+              <div class="card-price-row">
+                <div class="card-price">$50 <span>/ month</span></div>
+                <span class="card-type-pill">Independent House</span>
+              </div>
+              <h1>Ekta House</h1>
+              <p class="card-loc"><i class="fa-solid fa-location-dot"></i> Bus Stand, Satna</p>
+              <div class="card-meta-row">
+                <span><i class="fa-solid fa-bed"></i> 2BHK</span>
+                <span><i class="fa-solid fa-stairs"></i> 1st Floor</span>
+                <span><i class="fa-solid fa-user-check"></i> Ekta</span>
+              </div>
+              <a href="/Cards-info/card.html?title=Ekta%20House&price=50&location=Bus%20Stand%2C%20Satna&bhk=2BHK&floor=1st%20Floor&owner=Ekta&img=/Images/house-image/k2.jpg" class="btn">View Details <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
+
+          <article class="card-s" data-name="Shivangi House" data-location="Nazirabad, Satna" data-price="40" data-bhk="2BHK" data-type="Apartment">
+            <div class="card-media">
+              <img src="/Images/house-image/k3.jpg" alt="Shivangi House" loading="lazy" />
+              <span class="card-badge-status">Available</span>
+              <button class="card-fav-btn" type="button" aria-label="Save Shivangi House to favorites"><i class="fa-regular fa-heart"></i></button>
+            </div>
+            <div class="info">
+              <div class="card-price-row">
+                <div class="card-price">$40 <span>/ month</span></div>
+                <span class="card-type-pill">Apartment</span>
+              </div>
+              <h1>Shivangi House</h1>
+              <p class="card-loc"><i class="fa-solid fa-location-dot"></i> Nazirabad, Satna</p>
+              <div class="card-meta-row">
+                <span><i class="fa-solid fa-bed"></i> 2BHK</span>
+                <span><i class="fa-solid fa-stairs"></i> Ground Floor</span>
+                <span><i class="fa-solid fa-user-check"></i> Shivangi</span>
+              </div>
+              <a href="/Cards-info/card.html?title=Shivangi%20House&price=40&location=Nazirabad%2C%20Satna&bhk=2BHK&floor=Ground&owner=Shivangi&img=/Images/house-image/k3.jpg" class="btn">View Details <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </article>
         </div>
-    </footer>
-    <!--== JS (Bootstrap) ==-->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+      </section>
 
-    <!-- js file -->
-    <script src="app.js"></script>
+      <!-- Empty State -->
+      <div class="empty-state" id="emptyState">
+        <i class="fa-solid fa-house-circle-xmark"></i>
+        <h3>No properties found.</h3>
+        <p>Try adjusting your search filters to discover more homes.</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- ====== Why Choose Rental Pay ====== -->
+  <section class="section-pad features-section">
+    <div class="container-rp">
+      <div class="section-header">
+        <span class="section-eyebrow">Why Rental Pay</span>
+        <h2 class="section-title">Designed for Trust &amp; Simplicity</h2>
+        <p class="section-subtitle">Everything you need to discover, evaluate, and move into your next rental home with confidence.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-certificate"></i></div>
+          <h3>Verified Rental Listings</h3>
+          <p>Thoughtfully curated homes with transparent pricing, room specs, and accurate location details.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-sliders"></i></div>
+          <h3>Easy Property Discovery</h3>
+          <p>Filter seamlessly by neighborhood, monthly budget, and BHK configuration in seconds.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-handshake"></i></div>
+          <h3>Direct Owner Connection</h3>
+          <p>Reach property owners directly through our streamlined enquiry and booking workflow.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+          <h3>Simple Rental Experience</h3>
+          <p>Whether you are a student, professional, or family, find and list homes without friction.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== How It Works ====== -->
+  <section class="section-pad steps-section">
+    <div class="container-rp">
+      <div class="section-header">
+        <span class="section-eyebrow">Simple Process</span>
+        <h2 class="section-title">How It Works</h2>
+        <p class="section-subtitle">Three effortless steps from browsing to moving in.</p>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-num">1</div>
+          <h3>Explore Properties</h3>
+          <p>Browse verified listings with clear monthly pricing, room photos, and neighborhood details.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">2</div>
+          <h3>Connect With Owners</h3>
+          <p>Open any property to view full room specifications and send a direct booking enquiry.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">3</div>
+          <h3>Find Your New Home</h3>
+          <p>Schedule a visit, finalize terms directly with the owner, and settle into your ideal space.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== About Section ====== -->
+  <section class="about section-pad" id="about">
+    <div class="container-rp">
+      <div class="about-grid">
+        <div class="about-img-wrap">
+          <img src="/Images/data-image/about-img.png" alt="About Rental Pay" loading="lazy" />
+        </div>
+        <div>
+          <span class="section-eyebrow">About Rental Pay</span>
+          <h2 class="section-title" style="text-align:left;">A Modern Way to Find &amp; Share Homes</h2>
+          <p class="section-subtitle" style="margin-bottom: 1.5rem;">
+            Welcome to Rental Pay, your destination for finding rental properties tailored to your lifestyle. Whether you're a student searching for a cozy room, a young professional seeking an urban apartment, or a family looking for a spacious home, we connect renters with landlords seamlessly.
+          </p>
+          <a href="#Rent_House" class="btn-rp btn-primary-rp">Let's Find a Place You'll Love</a>
+        </div>
+      </div>
+
+      <div class="about-pillars">
+        <div class="pillar-card">
+          <h4>Our Story</h4>
+          <p>Born as a collaborative web initiative by Team KRKS, Rental Pay was created to replace fragmented house-hunting with a clean, welcoming digital experience.</p>
+        </div>
+        <div class="pillar-card">
+          <h4>Our Mission</h4>
+          <p>To simplify property rentals by giving tenants transparent discovery tools and empowering homeowners to list properties effortlessly.</p>
+        </div>
+        <div class="pillar-card">
+          <h4>Our Vision</h4>
+          <p>Building a trustworthy local rental ecosystem where every student, family, and property owner experiences clarity and respect.</p>
+        </div>
+      </div>
+
+      <div class="section-header" style="margin-bottom: 2.25rem;">
+        <span class="section-eyebrow">Our Team</span>
+        <h3 class="section-title" style="font-size: 2rem;">Meet the Creators</h3>
+      </div>
+
+      <div class="team-grid">
+        <div class="team-card">
+          <img src="/Images/data-image/pass-1.jpeg" alt="Kayas Mishra" />
+          <h4>Kayas Mishra</h4>
+          <span>Frontend Developer</span>
+        </div>
+        <div class="team-card">
+          <img src="/Images/data-image/pass-2.jpeg" alt="Sneha Goyal" />
+          <h4>Sneha Goyal</h4>
+          <span>Frontend Developer</span>
+        </div>
+        <div class="team-card">
+          <img src="/Images/data-image/pass-3.png" alt="Ritik Gupta" />
+          <h4>Ritik Gupta</h4>
+          <span>Backend Developer</span>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar-fallback">KG</div>
+          <h4>Kajal Gupta</h4>
+          <span>UI &amp; Content</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Services Section ====== -->
+  <section class="services section-pad" id="services">
+    <div class="container-rp">
+      <div class="section-header">
+        <span class="section-eyebrow">What We Offer</span>
+        <h2 class="section-title">Our Services</h2>
+        <p class="section-subtitle">Tailored solutions for tenants, property owners, and community support.</p>
+      </div>
+
+      <div class="services-container">
+        <div class="services-box">
+          <div class="service-icon-wrap"><i class="fa-solid fa-house-user"></i></div>
+          <h3>Find a Rental Home</h3>
+          <p>Discover comfortable properties based on location, monthly budget, and room requirements. Browse verified listings and inspect full property details.</p>
+          <a href="#Rent_House" class="btn_k">Browse Listings <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <div class="services-box">
+          <div class="service-icon-wrap"><i class="fa-solid fa-house-chimney-medical"></i></div>
+          <h3>List Your Property</h3>
+          <p>Publish your house or room for rent in minutes. Upload property photos, set your monthly rent, and connect directly with prospective tenants.</p>
+          <a href="#newEntry" class="btn_k">Add Yours <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <div class="services-box">
+          <div class="service-icon-wrap"><i class="fa-solid fa-hand-holding-heart"></i></div>
+          <h3>Community Support</h3>
+          <p>Beyond rentals, we collect community funds to support underprivileged children who lack safe housing and shelter. Join us in making a difference.</p>
+          <a href="#donate" class="btn_k" id="openDonateModal">Donate Now <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Add Your House Section ====== -->
+  <section class="newEntry section-pad" id="newEntry">
+    <div class="container-rp">
+      <div class="section-header">
+        <span class="section-eyebrow">For Property Owners</span>
+        <h2 class="section-title">Add Your House Information</h2>
+        <p class="section-subtitle">Publish your rental property directly to our marketplace in a few simple steps.</p>
+      </div>
+
+      <div class="entry-card">
+        <form class="newEnt-Form" action="/" method="POST" id="addPropertyForm">
+          <h3 class="form-section-title">A. Owner Information</h3>
+          <div class="form-grid-2">
+            <div class="form-group-rp">
+              <label for="name">Full Name</label>
+              <input type="text" name="name" id="name" placeholder="e.g. Kayas Mishra" required />
+            </div>
+            <div class="form-group-rp">
+              <label for="email">Email Address</label>
+              <input type="email" name="email" id="email" placeholder="owner@example.com" required />
+            </div>
+            <div class="form-group-rp">
+              <label for="contact">Contact Number</label>
+              <input type="tel" name="phone" id="contact" placeholder="+91 98765 43210" required />
+            </div>
+            <div class="form-group-rp">
+              <label for="address">Property Location / Address</label>
+              <input type="text" name="address" id="address" placeholder="e.g. Civil Line, Satna" required />
+            </div>
+          </div>
+
+          <h3 class="form-section-title">B. Property Information</h3>
+          <div class="form-grid-2">
+            <div class="form-group-rp">
+              <label for="room">Rooms (BHK)</label>
+              <input type="text" name="rooms" id="room" placeholder="e.g. 2BHK" required />
+            </div>
+            <div class="form-group-rp">
+              <label for="price">Monthly Rental Price ($)</label>
+              <input type="text" name="price" id="price" placeholder="e.g. 45" required />
+            </div>
+            <div class="form-group-rp">
+              <label for="floor">Floor Number</label>
+              <input type="text" name="floor" id="floor" placeholder="e.g. Ground / 1st Floor" required />
+            </div>
+            <div class="form-group-rp">
+              <label for="reg_date">Available From Date</label>
+              <input type="date" name="booking" id="reg_date" required />
+            </div>
+          </div>
+
+          <h3 class="form-section-title">C. Property Images</h3>
+          <div class="form-grid-2">
+            <div class="upload-zone">
+              <label for="homefile"><i class="fa-solid fa-cloud-arrow-up"></i> Main House Image (Max 1)</label>
+              <input type="file" name="house_img" id="homefile" class="file" accept="image/*" />
+              <div class="upload-preview-row" id="homePreview"></div>
+            </div>
+            <div class="upload-zone">
+              <label for="roomfiles"><i class="fa-solid fa-images"></i> Room Images (Max 6)</label>
+              <input type="file" name="room_img" id="roomfiles" class="file" accept="image/*" multiple="multiple" />
+              <div class="upload-preview-row" id="roomsPreview"></div>
+            </div>
+          </div>
+
+          <div class="form-feedback" id="entryFeedback"></div>
+
+          <div class="form-actions-rp">
+            <button type="reset" class="btn-rp btn-outline-rp" id="resetEntryBtn">Cancel</button>
+            <button class="btn-rp btn-primary-rp newEnt-btn" onclick="addCard(); event.preventDefault();" type="submit">
+              <i class="fa-solid fa-upload"></i> Submit Property
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Full-Width CTA Section ====== -->
+  <section class="cta-banner">
+    <div class="container-rp">
+      <h2>Ready to Find Your Next Home?</h2>
+      <p>Start exploring rental properties and discover a place that feels like home.</p>
+      <div class="cta-actions">
+        <a href="#Rent_House" class="btn-rp btn-gold-rp">Browse Properties</a>
+        <a href="#newEntry" class="btn-rp btn-outline-light">List Your Property</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== Footer Section ====== -->
+  <footer class="footer">
+    <div class="foot-container">
+      <div class="row-f">
+        <div class="foot-brand">
+          <h3>Rental Pay</h3>
+          <p>Your trusted platform for hassle-free room and home rentals, connecting tenants and property owners directly.</p>
+        </div>
+        <div class="foot-col">
+          <h4>Website</h4>
+          <ul>
+            <li><a href="#Home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#Rent_House">Rent Houses</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h4>Get Help</h4>
+          <ul>
+            <li><a href="#privacy" data-info="Privacy Policy">Privacy Policy</a></li>
+            <li><a href="#terms" data-info="Terms &amp; Conditions">Terms &amp; Conditions</a></li>
+            <li><a href="#payment" data-info="Payment Options">Payment Option</a></li>
+            <li><a href="#faqs" data-info="FAQs">FAQs</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h4>Developers</h4>
+          <ul>
+            <li><a href="#about">Kayas Mishra</a></li>
+            <li><a href="#about">Sneha Goyal</a></li>
+            <li><a href="#about">Ritik Gupta</a></li>
+            <li><a href="#about">Kajal Gupta</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h4>Follow Us</h4>
+          <div class="social-link-f">
+            <a href="https://github.com/KayasSecret" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="#social" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#social" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#social" aria-label="Discord"><i class="fa-brands fa-discord"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>&copy; 2026 Rental Pay (Team KRKS). All rights reserved.</span>
+        <span>Built with HTML5, CSS3 &amp; JavaScript</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ====== Community Donate / Info Modal ====== -->
+  <div class="rp-modal" id="rpModal" role="dialog" aria-modal="true" aria-labelledby="rpModalTitle">
+    <div class="rp-modal-card">
+      <button class="rp-modal-close" id="rpModalClose" aria-label="Close modal"><i class="fa-solid fa-xmark"></i></button>
+      <h3 id="rpModalTitle" style="font-family: var(--font-display); color: var(--color-forest); margin-bottom: 0.75rem;">Community Support</h3>
+      <p id="rpModalBody" style="color: var(--color-text-muted); margin-bottom: 1.5rem;">
+        Thank you for supporting Rental Pay's initiative to help underprivileged children access safe shelter and housing resources.
+      </p>
+      <button type="button" class="btn-rp btn-primary-rp" id="rpModalOk">Close</button>
+    </div>
+  </div>
+
+  <!-- App JS -->
+  <script src="/app.js"></script>
 </body>
 </html>

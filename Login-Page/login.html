@@ -1,143 +1,195 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rent Pay - The rental house</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Log In / Sign Up — Rental Pay</title>
 
-	<!---Normal CSS File-->
-    <link rel="stylesheet" href="/Login-Page/login.css">
-	<link rel="stylesheet" href="/style.css">
+  <!-- Favicon -->
+  <link rel="shortcut icon" href="/Images/data-image/logo-k.jpg" type="image/x-icon" />
 
-	<!-- Bootstrap Link (CDN) -->
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
 
-     <!--Logo-->
-	 <link rel="shortcut icon" href="/Images/data-image/logo-k.jpg" type="image/x-icon">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
 
-	 <!--Google Fonts-->
-	 <link rel="preconnect" href="https://fonts.googleapis.com">
-	 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
-	
-	<!--Font Awesome-->
-	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-
+  <!-- Design System + Auth CSS -->
+  <link rel="stylesheet" href="/style.css" />
+  <link rel="stylesheet" href="/Login-Page/login.css" />
 </head>
 <body>
-    <!-- ====== Navigation Section ======= -->
-	<nav class="nav" data-spy="affix">
-		<div class="head-f1">
-		   <img src="/Images/data-image/logo-k-removebg-preview.png"> Rental Pay
-		</div>
-		<div class="head-f2">
-			<ul class="nav_btn">
-				<li><a href="/index.html">Home</a></li>
-				<li><a href="/index.html">About</a></li>
-				<li><a href="/index.html">Services</a></li>
-				<li><a href="/index.html">RentHouse</a></li>
-				<li><a class="btn btn-success kayas-btn" href = "/Login-Page/login.html"> Log in/Sign Up</a></li>
-			</ul>
-		</div>
-	</nav>
-	<br>
-	
-	<!-- ========== Login Form ========== -->
-	<main>
-		<h2>Rent Pay : Login Form</h2>
-		<div class="container" id="container">
-			<div class="form-container sign-up-container">
-				<form action="" method="POST" class="sign_up">
-					<h1>Create Account</h1>
-					<div class="social-container">
-						<a href="#" class="social"><i class="fab fa-facebook-f"></i></a>
-						<a href="#" class="social"><i class="fab fa-google-plus-g"></i></a>
-						<a href="#" class="social"><i class="fab fa-linkedin-in"></i></a>
-					</div>
-					<span>or use your email for registration</span>
-					<input type="text" name="name" placeholder="Name" required  />
-					<input type="email" name="email" placeholder="Email" required />
-					<input type="password" name="password" placeholder="Password" required />
-					<button class="loginBtn" type="submit">Sign Up</button>
-				</form>
-			</div>
-			<div class="form-container sign-in-container">
-				<form class="sign_in">
-					<h1>Sign in</h1>
-					<div class="social-container">
-						<a href="#" class="social"><i class="fab fa-facebook-f"></i></a>
-						<a href="#" class="social"><i class="fab fa-google-plus-g"></i></a>
-						<a href="#" class="social"><i class="fab fa-linkedin-in"></i></a>
-					</div>
-					<span>or use your account</span>
-					<input type="email" placeholder="Email" required />
-					<input type="password" placeholder="Password" required />
-					<a href="#">Forgot your password?</a>
-					<button class="loginBtn" >Sign In</button>
-				</form>
-			</div>
-			<div class="overlay-container">
-				<div class="overlay">
-					<div class="overlay-panel overlay-left">
-						<h1>Welcome Back!</h1>
-						<p class="signUp_p">To keep connected with us please login with your personal info</p>
-						<button class="ghost loginBtn" id="signIn">Sign In</button>
-					</div>
-					<div class="overlay-panel overlay-right">
-						<h1>Hello, Tenant</h1>
-						<p class="signUp_p">Your house will be sold in this form <br>
-						Only then will you come to a rented house</p>
-						<button class="ghost loginBtn" id="signUp">Sign Up</button>
-					</div>
-				</div>
-			</div>
-		</div>
-	</main>
-     <!-- ====== Footer Section ====== -->
-    <footer class="footer">
-        <div class="foot-container">
-            <div class="row-f">
-                <div class="foot-col">
-                    <h4>Webiste</h4>
-                    <ul>
-                       <li><a href="#Home">Home</a></li>
-                       <li><a href="#about">About</a></li>
-                       <li><a href="#services">Services</a></li>
-                       <li><a href="#Rent_House">RentHouse</a></li>
-                    </ul>
-                </div>
-                <div class="foot-col">
-                    <h4>Get Help</h4>
-                    <ul>
-                       <li><a href="#">Privacy</a></li>
-                       <li><a href="#">Terms & Condition</a></li>
-                       <li><a href="#">Payment Option</a></li>
-                       <li><a href="#">FAQs</a></li>
-                    </ul>
-                </div>
-                <div class="foot-col">
-                    <h4>Developers</h4>
-                    <ul>
-                       <li><a href="#">Kayas Mishra</a></li>
-                       <li><a href="#">Sneha Goyal</a></li>
-                       <li><a href="#">Ritik Gupta</a></li>
-                       <li><a href="#">Kajal Gupta</a></li>
-                    </ul>
-                </div>
-                <div class="foot-col">
-                    <h4>Follow Us</h4>
-                    <div class="social-link-f">
-                        <a href="#"><i class="fa-brands fa-github"></i></a>
-                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
-                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
-                        <a href="#"><i class="fa-brands fa-discord"></i></a>
-                    </div>
-                    <div class="img-foot"></div>
-                </div>
-            </div>
-        </div>
-    </footer>
 
-	<!-- ======= JS Link ======= -->
-	<script src="/app.js"></script>
+  <!-- ====== Navigation Section ====== -->
+  <nav class="nav scrolled" id="navbar">
+    <div class="nav-inner">
+      <a href="/index.html" class="head-f1">
+        <img src="/Images/data-image/logo-k-removebg-preview.png" alt="Rental Pay Logo" />
+        <span>Rental Pay</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <div class="head-f2" id="navMenu">
+        <ul class="nav_btn">
+          <li><a href="/index.html#Home">Home</a></li>
+          <li><a href="/index.html#about">About</a></li>
+          <li><a href="/index.html#services">Services</a></li>
+          <li><a href="/index.html#Rent_House">Rent Houses</a></li>
+          <li><a class="kayas-btn" href="/Login-Page/login.html"><i class="fa-regular fa-user"></i> Log In / Sign Up</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ====== Split-Screen Authentication ====== -->
+  <main class="auth-main">
+    <div class="auth-shell">
+      <!-- Left Real Estate Brand Panel -->
+      <aside class="auth-visual">
+        <div class="auth-brand">
+          <img src="/Images/data-image/logo-k-removebg-preview.png" alt="Rental Pay" />
+          <span>Rental Pay</span>
+        </div>
+
+        <div class="auth-visual-copy">
+          <h1>Welcome Back to Effortless Home Discovery.</h1>
+          <p>Sign in to manage your saved properties, connect directly with verified owners, or list your own rental home.</p>
+        </div>
+
+        <div class="auth-visual-footer">
+          <i class="fa-solid fa-shield-halved"></i>
+          <span>Trusted by tenants &amp; property owners across Satna</span>
+        </div>
+      </aside>
+
+      <!-- Right Forms Panel -->
+      <section class="auth-forms-panel container" id="container">
+        <div class="auth-tabs">
+          <button type="button" class="auth-tab-btn active" id="signIn">Sign In</button>
+          <button type="button" class="auth-tab-btn" id="signUp">Create Account</button>
+        </div>
+
+        <!-- Sign In Form -->
+        <div class="form-container sign-in-container">
+          <form class="sign_in auth-form" action="#" method="POST">
+            <h2>Sign In</h2>
+            <p class="auth-sub">Enter your credentials to access your Rental Pay account.</p>
+
+            <div class="social-container">
+              <a href="#" aria-label="Sign in with Facebook"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" aria-label="Sign in with Google"><i class="fab fa-google"></i></a>
+              <a href="#" aria-label="Sign in with LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+
+            <div class="auth-divider">or continue with email</div>
+
+            <div class="auth-field">
+              <label for="loginEmail">Email Address</label>
+              <input type="email" id="loginEmail" placeholder="you@example.com" required />
+            </div>
+
+            <div class="auth-field">
+              <label for="loginPassword">Password</label>
+              <div class="input-wrap">
+                <input type="password" id="loginPassword" placeholder="Enter your password" required />
+                <button type="button" class="toggle-password" aria-label="Toggle password visibility"><i class="fa-regular fa-eye"></i></button>
+              </div>
+            </div>
+
+            <div class="auth-options">
+              <label><input type="checkbox" /> Remember me</label>
+              <a href="#">Forgot your password?</a>
+            </div>
+
+            <button class="loginBtn" type="submit">Sign In</button>
+          </form>
+        </div>
+
+        <!-- Sign Up Form -->
+        <div class="form-container sign-up-container">
+          <form action="" method="POST" class="sign_up auth-form">
+            <h2>Create Account</h2>
+            <p class="auth-sub">Join Rental Pay as a tenant or property owner.</p>
+
+            <div class="social-container">
+              <a href="#" aria-label="Sign up with Facebook"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" aria-label="Sign up with Google"><i class="fab fa-google"></i></a>
+              <a href="#" aria-label="Sign up with LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+
+            <div class="auth-divider">or register with email</div>
+
+            <div class="auth-field">
+              <label for="signupName">Full Name</label>
+              <input type="text" id="signupName" name="name" placeholder="Your full name" required />
+            </div>
+
+            <div class="auth-field">
+              <label for="signupEmail">Email Address</label>
+              <input type="email" id="signupEmail" name="email" placeholder="you@example.com" required />
+            </div>
+
+            <div class="auth-field">
+              <label for="signupPassword">Password</label>
+              <div class="input-wrap">
+                <input type="password" id="signupPassword" name="password" placeholder="Create a password" required />
+                <button type="button" class="toggle-password" aria-label="Toggle password visibility"><i class="fa-regular fa-eye"></i></button>
+              </div>
+            </div>
+
+            <button class="loginBtn" type="submit">Sign Up</button>
+          </form>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- ====== Footer ====== -->
+  <footer class="footer">
+    <div class="foot-container">
+      <div class="row-f">
+        <div class="foot-brand">
+          <h3>Rental Pay</h3>
+          <p>Your trusted platform for hassle-free room and home rentals.</p>
+        </div>
+        <div class="foot-col">
+          <h4>Website</h4>
+          <ul>
+            <li><a href="/index.html#Home">Home</a></li>
+            <li><a href="/index.html#about">About</a></li>
+            <li><a href="/index.html#services">Services</a></li>
+            <li><a href="/index.html#Rent_House">Rent Houses</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h4>Developers</h4>
+          <ul>
+            <li><a href="/index.html#about">Kayas Mishra</a></li>
+            <li><a href="/index.html#about">Sneha Goyal</a></li>
+            <li><a href="/index.html#about">Ritik Gupta</a></li>
+            <li><a href="/index.html#about">Kajal Gupta</a></li>
+          </ul>
+        </div>
+        <div class="foot-col">
+          <h4>Follow Us</h4>
+          <div class="social-link-f">
+            <a href="https://github.com/KayasSecret" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="#social" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#social" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#social" aria-label="Discord"><i class="fa-brands fa-discord"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>&copy; 2026 Rental Pay (Team KRKS). All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- App JS -->
+  <script src="/app.js"></script>
 </body>
 </html>
